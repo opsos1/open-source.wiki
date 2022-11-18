@@ -1,4 +1,4 @@
-## <img height="36px" src="https://img.shields.io/badge/OSS OpenSourceSoftware-ffffff?style=for-the-badge&logo=Open Source Initiative&logoColor=#3DA639"/> 
+## <img height="36px" src="https://img.shields.io/badge/OSS OpenSourceSoftware-ffffff?style=for-the-badge&logo=Open Source Initiative&logoColor=#3DA639"/> <br> OpenSourceSoftware
 오픈소스에 대한 개요와 역사, 현재 상황 등<br>
 지금까지의 오픈소스를 설명하고, 오픈소스의 라이선스 종류를 소개하고 있습니다.
 
