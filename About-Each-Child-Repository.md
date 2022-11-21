@@ -1,4 +1,5 @@
 ## <img height="36px" src="https://img.shields.io/badge/OSS OpenSourceSoftware-ffffff?style=for-the-badge&logo=Open Source Initiative&logoColor=#3DA639"/> <br> OpenSourceSoftware
+
 오픈소스에 대한 개요와 역사, 현재 상황 등<br>
 지금까지의 오픈소스를 설명하고, 오픈소스의 라이선스 종류를 소개하고 있습니다.
 
@@ -11,6 +12,10 @@
 
 오래된 mysql, 크로미움 등 프로젝트들도 오픈소스로 개발되었으며,<br>
 현재까지도 많은 수의 오픈소스 소프트웨어들이 개발되고 있습니다.
+
+<br>
+
+<img height="36px" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=#181717"/>
 
 <br>
 
